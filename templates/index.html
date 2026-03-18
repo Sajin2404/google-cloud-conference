@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Cloud Summit '26 | Technical Conference</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="hero">
+        <div class="header-overlay">
+            <div class="logo">Google Cloud Summit '26</div>
+            <h1>The Future of Cloud Technologies</h1>
+            <p class="subtitle">A 1-Day Technical Conference</p>
+            <p class="meta">
+                <span class="date">📅 March 18, 2026</span>
+                <span class="location">📍 Moscone Center, San Francisco</span>
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="controls" aria-label="Search Schedule">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by title or speaker...">
+                <select id="categorySelect" aria-label="Filter by Category">
+                    <option value="">All Categories</option>
+                    <option value="1">Category 1 (Dev & AI)</option>
+                    <option value="2">Category 2 (Infra & Sec)</option>
+                </select>
+                <button id="searchBtn">Search Schedule</button>
+            </div>
+        </section>
+
+        <section class="schedule" aria-label="Conference Schedule">
+            <h2>Conference Agenda</h2>
+            <div id="talksList" class="talks-grid">
+                <!-- Javascript will dynamically inject talks here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Google Cloud Platform Event. Dummy Data Example.</p>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
